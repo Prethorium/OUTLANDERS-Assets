@@ -1,0 +1,2 @@
+# OUTLANDERS-Assets
+OUTLANDERS IDLE — Game Assets
